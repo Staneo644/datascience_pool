@@ -1,0 +1,12 @@
+services:
+  postgress:
+    image: postgres:latest
+    container_name: postgres_container
+    environment:
+      - POSTGRES_USER=${PGSQL_USERNAME}
+      - POSTGRES_PASSWORD=${PGSQL_PASSWORD}
+      - POSTGRES_DB=${PGSQL_NAME}
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./subject:/var/lib/postgresql/import:Z

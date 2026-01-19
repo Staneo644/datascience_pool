@@ -1,0 +1,6 @@
+subject
+.env
+utils/__pycache__/
+ex01/__pycache__/
+ex02/__pycache__/
+ex03/__pycache__/
